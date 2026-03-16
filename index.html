@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hamad Ullah — Frontend Developer</title>
+  <meta name="description" content="Hamad Ullah is a Frontend Developer from Peshawar, Pakistan. Portfolio showcasing responsive web projects, UI/UX implementation, and frontend development work.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ─── Header ─── -->
+  <header class="site-header" id="top">
+    <nav class="nav">
+      <a href="#top" class="nav__logo">H.</a>
+      <ul class="nav__links">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#experience" class="nav__link">Experience</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#education" class="nav__link">Education</a></li>
+        <li><a href="https://github.com/Hamadullah12" class="nav__link" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+      </ul>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ─── Hero ─── -->
+  <section class="hero" id="hero">
+    <div class="hero__inner">
+      <h1 class="hero__title">Hamad Ullah.</h1>
+      <p class="hero__subtitle">Frontend Developer</p>
+      <p class="hero__bio">Detail-oriented Frontend Developer with hands-on experience building responsive, pixel-perfect websites from UI/UX designs. Completed a 3-month on-site internship at Ezitech Software House, shipping production-ready projects in HTML, CSS, JavaScript, and Tailwind CSS. Passionate about clean code, smooth interactions, and turning design mockups into scalable web experiences.</p>
+      <div class="hero__cta">
+        <a href="#projects" class="btn btn--primary">View Projects</a>
+        <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── About / Skills ─── -->
+  <section class="about" id="about">
+    <header class="section-header">
+      <span class="section-header__label">About Me</span>
+      <h2 class="section-header__title">Who I Am</h2>
+    </header>
+
+    <div class="about__content">
+      <div class="about__bio">
+        <p>I'm a frontend developer based in <strong>Peshawar, Pakistan</strong> with a passion for transforming UI/UX designs into clean, scalable, and responsive websites. I've developed multiple frontend projects during my internship and personal practice, focusing on writing semantic HTML, modular CSS, and interactive JavaScript.</p>
+      </div>
+
+      <div class="about__contact-strip">
+        <div class="contact-item">
+          <span class="contact-item__label">Phone</span>
+          <span class="contact-item__value">+92-3449818288</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-item__label">Email</span>
+          <a href="mailto:hamadfma6@gmail.com" class="contact-item__value contact-item__link">hamadfma6@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-item__label">Location</span>
+          <span class="contact-item__value">Peshawar, Pakistan</span>
+        </div>
+      </div>
+
+      <div class="about__skills">
+        <h3 class="about__skills-title">Technical Skills</h3>
+        <div class="skills-grid">
+          <span class="skill-pill">HTML5</span>
+          <span class="skill-pill">CSS3</span>
+          <span class="skill-pill">JavaScript</span>
+          <span class="skill-pill">Tailwind CSS</span>
+          <span class="skill-pill">Responsive Design</span>
+          <span class="skill-pill">UI/UX to Code</span>
+          <span class="skill-pill">Git & GitHub</span>
+          <span class="skill-pill">DOM Manipulation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Experience ─── -->
+  <section class="experience" id="experience">
+    <header class="section-header">
+      <span class="section-header__label">Work Experience</span>
+      <h2 class="section-header__title">Where I've Worked</h2>
+    </header>
+
+    <div class="experience__timeline">
+      <article class="exp-card reveal">
+        <div class="exp-card__accent"></div>
+        <div class="exp-card__content">
+          <div class="exp-card__header">
+            <div>
+              <h3 class="exp-card__role">Frontend Developer Intern</h3>
+              <p class="exp-card__company">Ezitech Software House</p>
+            </div>
+            <span class="exp-card__duration">3 Months · On-Site</span>
+          </div>
+          <ul class="exp-card__details">
+            <li>Transformed UI/UX designs into fully responsive, pixel-perfect websites using HTML, CSS, JavaScript, and Tailwind CSS.</li>
+            <li>Built production-ready frontend projects including a pixel-perfect clone of the Ezitech homepage.</li>
+            <li>Collaborated with the development team on real client projects, following industry best practices for clean and maintainable code.</li>
+            <li>Gained hands-on experience with responsive layouts, cross-browser compatibility, and performance optimization.</li>
+          </ul>
+          <div class="exp-card__tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Tailwind CSS</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ─── Projects ─── -->
+  <section class="projects" id="projects">
+    <header class="section-header">
+      <span class="section-header__label">Selected Work</span>
+      <h2 class="section-header__title">Projects</h2>
+    </header>
+
+    <!-- Project 1 -->
+    <article class="project-card reveal" id="project-1">
+      <div class="project-card__content">
+        <span class="project-card__number">01</span>
+        <h3 class="project-card__title">Staging — Interior Design Studio</h3>
+        <p class="project-card__description">A sophisticated interior design studio landing page showcasing premium staging projects and design rules. Features a modern, clean layout with high-quality visual hierarchies.</p>
+        <div class="project-card__meta">
+          <div class="project-card__meta-block">
+            <span class="project-card__meta-label">Stack</span>
+            <div class="project-card__tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+          <div class="project-card__meta-block">
+            <span class="project-card__meta-label">Highlights</span>
+            <p class="project-card__meta-text">Clean grid architecture, responsive typography, and semantic structure optimized for visual storytelling.</p>
+          </div>
+        </div>
+        <div class="project-card__actions">
+          <a href="https://project02-staging.vercel.app/" class="btn btn--primary" target="_blank" rel="noopener">Live Demo</a>
+          <a href="https://github.com/Hamadullah12/project02-staging" class="project-card__link" target="_blank" rel="noopener">View Source &rarr;</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 2 -->
+    <article class="project-card project-card--reversed reveal" id="project-2">
+      <div class="project-card__content">
+        <span class="project-card__number">02</span>
+        <h3 class="project-card__title">CafeDine Restaurant Website</h3>
+        <p class="project-card__description">A stylish restaurant website featuring a modern menu, online ordering concepts, and free delivery info. Built to deliver a smooth and appetizing user experience.</p>
+        <div class="project-card__meta">
+          <div class="project-card__meta-block">
+            <span class="project-card__meta-label">Stack</span>
+            <div class="project-card__tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+          <div class="project-card__meta-block">
+            <span class="project-card__meta-label">Highlights</span>
+            <p class="project-card__meta-text">Responsive food menu, interactive navbar, and stylized CSS components for a premium dining brand feel.</p>
+          </div>
+        </div>
+        <div class="project-card__actions">
+          <a href="https://cafedine-six.vercel.app/" class="btn btn--primary" target="_blank" rel="noopener">Live Demo</a>
+          <a href="https://github.com/Hamadullah12/project-03-food-website" class="project-card__link" target="_blank" rel="noopener">View Source &rarr;</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ─── Education ─── -->
+  <section class="education" id="education">
+    <header class="section-header">
+      <span class="section-header__label">Academic Background</span>
+      <h2 class="section-header__title">Education</h2>
+    </header>
+
+    <div class="education__grid">
+      <article class="edu-card reveal" id="edu-1">
+        <div class="edu-card__icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.1 2.7 3 6 3s6-1.9 6-3v-5"/></svg>
+        </div>
+        <div class="edu-card__content">
+          <h3 class="edu-card__degree">Intermediate — Computer Science</h3>
+          <p class="edu-card__institution">Government College Peshawar</p>
+          <div class="edu-card__details">
+            <span class="edu-card__period">Oct 2022 — Sep 2024</span>
+            <span class="edu-card__score">1005 / 1200</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="edu-card reveal" id="edu-2">
+        <div class="edu-card__icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </div>
+        <div class="edu-card__content">
+          <h3 class="edu-card__degree">Secondary School Certificate (SSC)</h3>
+          <p class="edu-card__institution">Forward Model School, Saeedabad No. 2, Peshawar</p>
+          <div class="edu-card__details">
+            <span class="edu-card__period">Aug 2020 — Aug 2022</span>
+            <span class="edu-card__score">1043 / 1100</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ─── Footer / Contact ─── -->
+  <footer class="footer" id="contact">
+    <div class="footer__inner">
+      <p class="footer__availability">Available for collaboration and frontend development roles.</p>
+      <a href="mailto:hamadfma6@gmail.com" class="footer__email" id="footer-email">hamadfma6@gmail.com</a>
+      <div class="footer__contact-info">
+        <span class="footer__phone">+92-3449818288</span>
+        <span class="footer__divider">/</span>
+        <span class="footer__location">Peshawar, Pakistan</span>
+      </div>
+      <div class="footer__links">
+        <a href="https://github.com/Hamadullah12" class="footer__link" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="footer__copy">&copy; 2026 Hamad Ullah</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
